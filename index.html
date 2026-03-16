@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biotique | 1992-Ayurvedic Recipes for Skin & Hair Care</title>
+    <meta name="description"
+        content="Discover natural beauty with Biotique's premium ayurvedic skincare and haircare. Effective organic products based on 1992 recipes.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <h1>BIOTIQUE</h1>
+                    <span>Advanced Ayurveda</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#best-sellers">Best Sellers</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <i class="fa-solid fa-magnifying-glass" id="search-btn"></i>
+                    <i class="fa-regular fa-user" id="login-btn"></i>
+                    <i class="fa-solid fa-bag-shopping" id="cart-btn"></i>
+                    <i class="fa-solid fa-bars hamburger" id="mobile-menu-btn"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Advanced Organic Beauty</h2>
+                    <h1>Natural Healing <br> from Within</h1>
+                    <p>Ancient ayurvedic recipes meets 21st century biotechnology. Discover skincare that works with
+                        your biology.</p>
+                    <a href="#categories" class="btn btn-primary">Shop Collection</a>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=1000&auto=format&fit=crop"
+                    alt="Biotique Natural Products">
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2>Curated Collections</h2>
+                        <p>Find the perfect routine for your needs</p>
+                    </div>
+                </div>
+                <div class="category-grid">
+                    <div class="category-card" onclick="document.getElementById('gallery-modal').style.display='flex'">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?q=80&w=600" alt="Skin Care" onerror="this.src='https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=600'">
+                        <div class="category-overlay">
+                            <h3>Skin Care</h3>
+                            <p>Radiant & Clear</p>
+                        </div>
+                    </div>
+                    <div class="category-card" onclick="document.getElementById('gallery-modal').style.display='flex'">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=600" alt="Hair Care" onerror="this.src='https://images.unsplash.com/photo-1512290923902-8a9f81dc2069?q=80&w=600'">
+                        <div class="category-overlay">
+                            <h3>Hair Care</h3>
+                            <p>Strong & Lustrous</p>
+                        </div>
+                    </div>
+                    <div class="category-card" onclick="document.getElementById('gallery-modal').style.display='flex'">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=600" alt="Body Care" onerror="this.src='https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?q=80&w=600'">
+                        <div class="category-overlay">
+                            <h3>Body Care</h3>
+                            <p>Soft & Nourished</p>
+                        </div>
+                    </div>
+                    <div class="category-card" onclick="document.getElementById('gallery-modal').style.display='flex'">
+                        <img src="https://images.unsplash.com/photo-1481313438356-94cc46059b8b?q=80&w=600" alt="Makeup" onerror="this.src='https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=600'">
+                        <div class="category-overlay">
+                            <h3>Natural Makeup</h3>
+                            <p>Organic Glow</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concern Guide -->
+        <section class="concern-guide" style="background: #fff; padding: 100px 0;">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-bottom: 60px;">
+                    <span class="subtitle" style="display: block; color: var(--primary); letter-spacing: 2px; text-transform: uppercase; font-size: 0.8rem; font-weight: 700;">Find Your Solution</span>
+                    <h2 style="font-size: 3rem; margin-top: 10px;">Shop by Concern</h2>
+                </div>
+                <div class="concern-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px;">
+                    <div class="concern-item" style="background: var(--secondary); padding: 40px 30px; border-radius: 20px; text-align: center; transition: var(--transition); cursor: pointer;">
+                        <i class="fa-solid fa-droplet" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 20px;"></i>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Acne & Pores</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Deep cleansing solutions</p>
+                    </div>
+                    <div class="concern-item" style="background: var(--secondary); padding: 40px 30px; border-radius: 20px; text-align: center; transition: var(--transition); cursor: pointer;">
+                        <i class="fa-solid fa-sun" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 20px;"></i>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Tan Removal</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Brighten & Restore</p>
+                    </div>
+                    <div class="concern-item" style="background: var(--secondary); padding: 40px 30px; border-radius: 20px; text-align: center; transition: var(--transition); cursor: pointer;">
+                        <i class="fa-solid fa-scissors" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 20px;"></i>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Hair Fall</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Strengthen from roots</p>
+                    </div>
+                    <div class="concern-item" style="background: var(--secondary); padding: 40px 30px; border-radius: 20px; text-align: center; transition: var(--transition); cursor: pointer;">
+                        <i class="fa-solid fa-hourglass-start" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 20px;"></i>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 10px;">Anti-Aging</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Youthful radiance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Sellers -->
+        <section id="best-sellers" style="background-color: var(--secondary);">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2>Best Sellers</h2>
+                        <p>Most loved by our community</p>
+                    </div>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-img">
+                            <span class="product-tag">Hot</span>
+                            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=600&auto=format&fit=crop"
+                                alt="Bio Papaya Face Wash">
+                        </div>
+                        <div class="product-info">
+                            <h3>Bio Papaya Face Wash</h3>
+                            <div class="product-price">
+                                <span>₹249</span>
+                                <div class="add-to-cart"><i class="fa-solid fa-plus"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img">
+                            <span class="product-tag">New</span>
+                            <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?q=80&w=400&auto=format&fit=crop"
+                                alt="Bio Kelp Shampoo">
+                        </div>
+                        <div class="product-info">
+                            <h3>Bio Kelp Protein Shampoo</h3>
+                            <div class="product-price">
+                                <span>₹399</span>
+                                <div class="add-to-cart"><i class="fa-solid fa-plus"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=400&auto=format&fit=crop"
+                                alt="Bio Wheat Germ Cream">
+                        </div>
+                        <div class="product-info">
+                            <h3>Bio Wheat Germ Cream</h3>
+                            <div class="product-price">
+                                <span>₹560</span>
+                                <div class="add-to-cart"><i class="fa-solid fa-plus"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=400&auto=format&fit=crop"
+                                alt="Morning Nectar">
+                        </div>
+                        <div class="product-info">
+                            <h3>Morning Nectar Lotion</h3>
+                            <div class="product-price">
+                                <span>₹420</span>
+                                <div class="add-to-cart"><i class="fa-solid fa-plus"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Our Story Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1200&auto=format&fit=crop"
+                            alt="Biotique Heritage">
+                        <div class="est-badge">Est. 1992</div>
+                    </div>
+                    <div class="about-text">
+                        <span class="subtitle">Our Heritage</span>
+                        <h2>The Science of Life</h2>
+                        <p>Biotique is synonymous with serious skin and hair care developed from Ayurveda, the principal
+                            medical tradition in India for over 5000 years.</p>
+                        <p>Founded in 1992, our mission is to satisfy the diverse beauty needs of customers who seek
+                            efficacious natural beauty products that are as effective as they are environmentally
+                            responsible.</p>
+                        <div class="promise-grid">
+                            <div class="promise-item">
+                                <i class="fa-solid fa-leaf"></i>
+                                <span>100% Organic</span>
+                            </div>
+                            <div class="promise-item">
+                                <i class="fa-solid fa-flask-vial"></i>
+                                <span>Preservative Free</span>
+                            </div>
+                            <div class="promise-item">
+                                <i class="fa-solid fa-hand-holding-heart"></i>
+                                <span>Cruelty Free</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Ayurvedic Benefits -->
+        <section class="botanicals" style="background: var(--secondary); padding: 100px 0;">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-bottom: 60px;">
+                    <h2 style="font-size: 3rem;">Pure Botanicals</h2>
+                    <p>The essence of advanced ayurveda in every drop</p>
+                </div>
+                <div class="botanical-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;">
+                    <div class="botanical-card" style="text-align: center; background: #fff; padding: 40px; border-radius: 24px; box-shadow: var(--shadow);">
+                        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=400" alt="Neem" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;" onerror="this.src='https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=400'">
+                        <h4>Sacred Neem</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 10px;">The wonder leaf that detoxifies and purifies skin naturally.</p>
+                    </div>
+                    <div class="botanical-card" style="text-align: center; background: #fff; padding: 40px; border-radius: 24px; box-shadow: var(--shadow);">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=400" alt="Papaya" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;" onerror="this.src='https://images.unsplash.com/photo-1556228578-8d19110309b8?q=80&w=400'">
+                        <h4>Fresh Papaya</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 10px;">Enzymatic exfoliation for instant glow and tan removal.</p>
+                    </div>
+                    <div class="botanical-card" style="text-align: center; background: #fff; padding: 40px; border-radius: 24px; box-shadow: var(--shadow);">
+                        <img src="https://images.unsplash.com/photo-1505252585441-262106263520?q=80&w=400" alt="Saffron" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;" onerror="this.src='https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=400'">
+                        <h4>Pure Saffron</h4>
+                        <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 10px;">The royalty of herbs for brightening and spot correction.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials" style="padding: 100px 0;">
+            <div class="container">
+                <div class="section-header" style="text-align: center; margin-bottom: 60px;">
+                    <span class="subtitle">Our Community</span>
+                    <h2 style="font-size: 3rem; margin-top: 10px;">What Our Tribe Says</h2>
+                </div>
+                <div class="testimonial-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;">
+                    <div class="testi-card" style="padding: 40px; border: 1px solid #f0f0f0; border-radius: 24px; position: relative;">
+                        <i class="fa-solid fa-quote-left" style="font-size: 2rem; color: var(--secondary); position: absolute; top: 30px; left: 30px; z-index: -1; opacity: 0.5;"></i>
+                        <div class="stars" style="color: var(--accent); margin-bottom: 15px;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p style="font-style: italic; margin-bottom: 25px; color: var(--text-dark);">"The Bio Papaya face wash is a game changer. My skin has never felt this clean and glowing!"</p>
+                        <div class="user" style="display: flex; align-items: center; gap: 15px;">
+                            <div style="font-weight: 700;">Priya S.</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">Verified Buyer</div>
+                        </div>
+                    </div>
+                    <div class="testi-card" style="padding: 40px; border: 1px solid #f0f0f0; border-radius: 24px; position: relative;">
+                        <i class="fa-solid fa-quote-left" style="font-size: 2rem; color: var(--secondary); position: absolute; top: 30px; left: 30px; z-index: -1; opacity: 0.5;"></i>
+                        <div class="stars" style="color: var(--accent); margin-bottom: 15px;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p style="font-style: italic; margin-bottom: 25px; color: var(--text-dark);">"Love the authentic feel of Biotique. No chemicals, just pure nature. My go-to for hair care now."</p>
+                        <div class="user" style="display: flex; align-items: center; gap: 15px;">
+                            <div style="font-weight: 700;">Anand K.</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">Long-time User</div>
+                        </div>
+                    </div>
+                    <div class="testi-card" style="padding: 40px; border: 1px solid #f0f0f0; border-radius: 24px; position: relative;">
+                        <i class="fa-solid fa-quote-left" style="font-size: 2rem; color: var(--secondary); position: absolute; top: 30px; left: 30px; z-index: -1; opacity: 0.5;"></i>
+                        <div class="stars" style="color: var(--accent); margin-bottom: 15px;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p style="font-style: italic; margin-bottom: 25px; color: var(--text-dark);">"The Morning Nectar lotion is so lightweight and hydrating. Perfect for my morning routine!"</p>
+                        <div class="user" style="display: flex; align-items: center; gap: 15px;">
+                            <div style="font-weight: 700;">Meera J.</div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted);">Skincare Expert</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- FAQ Section -->
+        <section class="faq-section" style="padding: 100px 0; background-color: var(--secondary);">
+            <div class="container" style="max-width: 800px;">
+                <div class="section-header" style="text-align: center; margin-bottom: 60px;">
+                    <h2 style="font-size: 3rem;">Common Questions</h2>
+                </div>
+                <div class="faq-grid">
+                    <div class="faq-item" style="background: #fff; border-radius: 15px; margin-bottom: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                        <div class="faq-question" style="padding: 25px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 600;">
+                            <span>Are Biotique products 100% natural?</span>
+                            <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i>
+                        </div>
+                        <div class="faq-answer" style="padding: 0 25px 25px; color: var(--text-muted); display: none;">
+                            Yes, all Biotique products are 100% natural, preservative-free, and dermatologically tested.
+                        </div>
+                    </div>
+                    <div class="faq-item" style="background: #fff; border-radius: 15px; margin-bottom: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                        <div class="faq-question" style="padding: 25px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 600;">
+                            <span>How long does delivery take?</span>
+                            <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i>
+                        </div>
+                        <div class="faq-answer" style="padding: 0 25px 25px; color: var(--text-muted); display: none;">
+                            Standard delivery takes 3-5 business days across major cities in India.
+                        </div>
+                    </div>
+                    <div class="faq-item" style="background: #fff; border-radius: 15px; margin-bottom: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                        <div class="faq-question" style="padding: 25px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 600;">
+                            <span>Do you test on animals?</span>
+                            <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i>
+                        </div>
+                        <div class="faq-answer" style="padding: 0 25px 25px; color: var(--text-muted); display: none;">
+                            No, Biotique is a strictly cruelty-free brand. None of our products or ingredients are tested on animals.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <h2>BIOTIQUE</h2>
+                    </div>
+                    <p>Building on Indian ayurvedic heritage since 1992. No chemicals, No animal testing. Only pure
+                        natural goodness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Skin Care</a></li>
+                        <li><a href="#">Hair Care</a></li>
+                        <li><a href="#">Body Care</a></li>
+                        <li><a href="#">Fragrances</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                    </ul>
+                </div>
+                <div class="newsletter">
+                    <h4>Join Our Community</h4>
+                    <p>Subscribe for exclusive offers and ayurvedic tips.</p>
+                    <input type="email" placeholder="Your Email address">
+                    <button class="btn btn-primary" style="width: 100%;">Subscribe</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Biotique Advanced Ayurveda. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <div class="close-search" id="close-search">&times;</div>
+        <div class="search-box">
+            <input type="text" placeholder="Search for products, concerns, or ingredients...">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+    </div>
+
+    <!-- Login/Signup Modal -->
+    <div class="modal-overlay" id="modal-overlay" style="display: none;">
+        <div class="modal-box">
+            <div class="close-modal" id="close-modal">&times;</div>
+            <div class="modal-content">
+                <div class="auth-tabs">
+                    <span class="active" id="tab-login">Login</span>
+                    <span id="tab-signup">Sign Up</span>
+                </div>
+                <form id="auth-form" class="auth-form">
+                    <!-- Login Form -->
+                    <div id="login-fields">
+                        <div class="form-group">
+                            <label>Email or Mobile Number</label>
+                            <input type="text" placeholder="Enter Email / Mobile" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Password</label>
+                            <input type="password" placeholder="Enter Password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Log
+                            In</button>
+                    </div>
+
+                    <!-- Signup Form (Hidden by default) -->
+                    <div id="signup-fields" style="display: none;">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Mobile Number</label>
+                            <div style="display: flex; gap: 10px;">
+                                <input type="tel" placeholder="*********" style="flex: 1;" required>
+                                <button type="button" class="btn btn-primary"
+                                    style="padding: 10px; font-size: 0.7rem; width: auto; box-shadow: none;">Send
+                                    OTP</button>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Mobile OTP</label>
+                            <input type="text" placeholder="Enter 6-digit OTP" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <div style="display: flex; gap: 10px;">
+                                <input type="email" placeholder="example@mail.com" style="flex: 1;" required>
+                                <button type="button" class="btn btn-primary"
+                                    style="padding: 10px; font-size: 0.7rem; width: auto; box-shadow: none;">Send
+                                    OTP</button>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email OTP</label>
+                            <input type="text" placeholder="Enter 6-digit OTP" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Set Password</label>
+                            <input type="password" placeholder="Min 8 characters" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Confirm Password</label>
+                            <input type="password" placeholder="Re-type password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign
+                            Up</button>
+                    </div>
+
+                    <p class="auth-switch">Or continue with</p>
+                    <div class="social-auth">
+                        <button type="button" class="social-btn"><i class="fa-brands fa-google"></i> Google</button>
+                        <button type="button" class="social-btn"><i class="fa-brands fa-facebook"></i> Facebook</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Bag (<span id="cart-count">0</span>)</h3>
+            <div class="close-cart" id="close-cart">&times;</div>
+        </div>
+        <div class="cart-items" id="cart-items-list">
+            <p class="empty-msg">Your bag is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <span id="cart-total">₹0</span>
+            </div>
+            <button class="btn btn-primary" id="checkout-btn" style="width: 100%;">Checkout Now</button>
+        </div>
+    </div>
+
+    <!-- Order Success Modal -->
+    <div class="modal-overlay" id="order-success-modal" style="display: none;">
+        <div class="modal-box" style="text-align: center; padding: 3rem;">
+            <div class="success-icon" style="font-size: 4rem; color: var(--primary); margin-bottom: 1.5rem;">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2 style="font-size: 2rem; margin-bottom: 1rem;">Order Placed!</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Your ayurvedic goodness is on the way. Thank you
+                for choosing Biotique.</p>
+            <button class="btn btn-primary" id="close-success">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Product Gallery Modal -->
+    <div class="gallery-modal" id="gallery-modal">
+        <div class="gallery-modal-content">
+            <div class="gallery-header">
+                <h2 id="gallery-title">Category Name</h2>
+                <div class="close-gallery" id="close-gallery">&times;</div>
+            </div>
+            <div class="gallery-grid-inner" id="gallery-grid-inner">
+                <!-- Images will be injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
